@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="416" height="484" viewBox="0 0 416 484" role="img">
-<title>Last Quarter: 49.9% illuminated (waning). Next full moon in 22d 16h</title>
+<title>Last Quarter: 49.8% illuminated (waning). Next full moon in 22d 16h</title>
 <style>
   .dark { display: none; }
   .light { color: #8794a5; }
@@ -67,7 +67,7 @@
 </g>
 <g text-anchor="middle" class="caption" font-family="sans-serif">
 <text x="208" y="424" font-size="18" font-weight="bold">Last Quarter</text>
-<text x="208" y="447" font-size="15">49.9% illuminated (waning)</text>
+<text x="208" y="447" font-size="15">49.8% illuminated (waning)</text>
 <text x="208" y="467" font-size="13">Next full moon in 22d 16h</text>
 </g>
 </svg>
